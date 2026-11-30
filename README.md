@@ -1,38 +1,51 @@
-# Group 10 — WOC Finance Consulting Project (Track E)
+# Group 10: WOC Finance Consulting Project (Track E)
 
-KPMG-Sponsored IS Consulting Challenge, IS 3060-004, Fall 2026.
+KPMG-Sponsored IS Consulting Challenge, IS 3060-004, Fall 2026, University of Utah.
 
 ## Team
 
-| Name | uNID |
-|---|---|
-| Nick Kouzmanoff | u1574060 |
-| Nicholas Rudy | u1630750 |
-| Carter Wilson | u1487679 |
-| Evan Moynihan | u1555862 |
+| Name | uNID | Role |
+|---|---|---|
+| Nick Kouzmanoff | u1574060 | Project Lead / Presentation Lead |
+| Nicholas Rudy | u1630750 | Data Analyst |
+| Carter Wilson | u1487679 | Solution Designer / Technology Builder |
+| Evan Moynihan | u1555862 | Risk and Governance Lead |
 
 ## Track
 
-**Track E: Finance** — How should WOC use data to evaluate capital investments and forecast location-specific ROI?
+**Track E: Finance.** How should Wasatch Outfitters Collective (WOC) use financial data and decision support systems to evaluate capital investments and improve location-specific investment decisions?
 
 ## Problem Statement
 
-WOC's executive team has no standardized way to measure the return on capital purchases across its three store locations (Downtown SLC, Sandy, Park City). Decisions get made on instinct rather than a consistent financial comparison. Our team is building a capital investment scorecard that projects ROI and payback period by location so leadership can compare purchase decisions on the same criteria.
+WOC's executive team has been buying equipment, expanding rental fleets, and investing in store upgrades without a standardized way to evaluate whether those purchases pay off. Financial information lives in several disconnected spreadsheets, so the Finance Director, store managers, and executive leadership each work from a different, incomplete picture of asset performance across the Downtown SLC, Sandy, and Park City stores. Decisions such as buying new rental gear for Park City or renovating the Sandy repair shop are made on managerial intuition rather than a consistent comparison of projected return, and with a fourth location planned, that gap becomes more expensive.
 
-**Preliminary recommendation:** WOC should build a standardized capital investment scorecard that projects ROI and payback period by store location, so leadership can compare purchase decisions across all three locations using the same financial criteria instead of gut instinct.
+**Recommendation:** WOC should replace its spreadsheet-based capital tracking with an integrated Financial Information System that gives executives a dashboard of asset ROI by location, so investment decisions, including the fourth-location expansion, rest on consistent data instead of intuition.
+
+## Dataset
+
+`woc_track_e_finance.csv`, provided with the Track E materials: 400 capital investment records across the three locations and four asset types (Store Remodel, High-End Skis, Guided Tour Vans, E-Bikes), with initial cost, year-to-date revenue, year-to-date maintenance cost, net profit, and ROI percent.
 
 ## Repository Structure
 
-Each milestone folder holds the lab artifact for that stage of the consulting engagement. Work is committed progressively as each lab is completed, not assembled at the end.
+Each milestone folder holds the artifact for that stage of the engagement. Every slide in the final presentation draws from a file in one of these folders.
 
-- `milestone-01-tableau-dashboard/` — Lab 1: Tableau dashboard comparing revenue, expenses, and profitability by store.
-- `milestone-02-database-schema/` — Lab 2: SQL schema for the capital investment tracker (projected vs. actual ROI, payback period by store).
-- `milestone-03-wix-prototype/` — Lab 3: Wix prototype of the ROI scorecard interface, plus cloud/SaaS hosting evaluation.
-  - `milestone-03-wix-prototype/lab3-mobile-app/` — Lab 3: Thunkable mobile app prototype of the ROI calculator for store managers. See [lab3-mobile-app/README.md](milestone-03-wix-prototype/lab3-mobile-app/README.md).
-- `milestone-04-backend-prototype/` — Lab 4: Vibe-coded ROI/payback calculator backend.
-- `milestone-05-risk-register/` — Lab 5: Cybersecurity risk register for the data behind the scorecard.
-- `milestone-06-implementation-plan/` — Lab 6: Implementation timeline and AI governance plan.
+| Folder | Milestone and course lab | Artifact |
+|---|---|---|
+| `milestone-01-financial-performance-analysis/` | M1, Lab 2 (Tableau) | `Part2_WOC_Dashboard.twbx`, the Tableau dashboard "WOC Capital Investments: What Is Actually Working?" (ROI by asset type and location, initial cost vs. net profit, revenue vs. maintenance cost), and `Lab2_Tableau_Consulting_Memo.docx`, the written lab deliverables. |
+| `milestone-02-decision-support-analysis/` | M2, Lab 6 (Gemini business analysis) | `Decision_Support_Analysis.md`: evaluation of WOC's current capital planning process, its information gaps, and the recommended Financial Information System. |
+| `milestone-03-executive-dashboard-mobile-prototype/` | M3, Lab 3 (Thunkable) | `lab3-mobile-app/`: a Thunkable capital investment ROI calculator for store managers, with screenshots, a combined PDF, and a README containing the share link. |
+| `milestone-04-cloud-analytics-evaluation/` | M4, Lab 5 (Google Cloud) | `Cloud_Analytics_Evaluation.md`: comparison of hosting and analytics options for the dashboard on cost, scalability, reliability, and fit for a company of WOC's size. |
+| `milestone-05-ai-assisted-dashboard-prototype/` | M5, Lab 7 (AI-assisted web page) | A working single-page prototype of one dashboard feature (asset comparison by location), the prompt log used to build it, and `AI_Use_Case_and_Oversight.md` covering failure cases and human oversight. |
+| `milestone-06-governance-and-implementation/` | M6, Lab 11 equivalent (implementation) | `Implementation_Roadmap.md` (30-day, 60 to 90 day, and 6 to 12 month phases with owners and metrics) and `Risk_Register.md` (privacy, access, and data-quality risks with likelihood, impact, and controls). |
+
+## How the Milestones Connect
+
+1. **M1** analyzes the dataset to show which asset types and locations earn their cost back.
+2. **M2** uses those findings to define the decision support system WOC needs.
+3. **M3 and M5** prototype how a store manager or executive would use it: a mobile ROI calculator and a web dashboard feature.
+4. **M4** evaluates where that system could run.
+5. **M6** covers governance, risk, and the rollout plan, including the fourth location.
 
 ## Final Deliverable
 
-GitHub repository (this repo) plus a live executive consulting presentation (10–12 slides), drawn directly from the artifacts committed here.
+This repository plus a live executive consulting presentation of 10 to 12 slides, drawn directly from the artifacts committed here.
