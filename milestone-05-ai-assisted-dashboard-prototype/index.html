@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WOC Asset ROI by Location (prototype)</title>
+<style>
+body{font-family:Arial,sans-serif;margin:24px;color:#111;max-width:980px}
+h1{font-size:22px;margin:0 0 4px}.sub{color:#555;margin:0 0 16px;font-size:14px}
+.controls{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:16px;font-size:14px}
+select{padding:4px}
+.kpis{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.kpi{border:1px solid #ccc;border-radius:6px;padding:8px 12px;min-width:150px}.kpi b{display:block;font-size:20px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin-bottom:16px}
+th,td{border:1px solid #ccc;padding:6px 8px;text-align:right}th:first-child,td:first-child{text-align:left}
+.pos{background:#d6efd8}.neg{background:#f6d5d5}.mid{background:#f5f0cf}
+.bar{height:14px;display:inline-block;vertical-align:middle}
+.note{font-size:12px;color:#555}
+</style></head><body>
+<h1>Wasatch Outfitters Collective: Asset ROI by Location</h1>
+<p class="sub">Prototype for Milestone 5 (Track E: Finance). Source: woc_track_e_finance.csv, 400 investments, 2025. ROI is cost-weighted: sum of Net_Profit / sum of Initial_Cost.</p>
+<div class="controls">
+<label>Location <select id="loc"><option>All</option></select></label>
+<label>Asset type <select id="asset"><option>All</option></select></label>
+</div>
+<div class="kpis" id="kpis"></div>
+<table id="grid"></table>
+<h3 style="font-size:16px">ROI by selection</h3>
+<table id="list"></table>
+<p class="note">Colors: green = ROI above +10%, yellow = between -10% and +10%, red = below -10% (team thresholds, see Milestone 2). Net_Profit is used as supplied in the dataset; it does not equal Revenue minus Maintenance (see Milestone 2 caveats).</p>
+<script>
+const DATA=[{"loc": "Downtown SLC", "asset": "E-Bikes", "n": 35, "cost": 1021232.29, "rev": 1517140.07, "mnt": 128723.71, "net": 367184.07, "neg": 5.7}, {"loc": "Downtown SLC", "asset": "Guided Tour Vans", "n": 41, "cost": 1074912.36, "rev": 948991.56, "mnt": 145479.48, "net": -271400.3, "neg": 70.7}, {"loc": "Downtown SLC", "asset": "High-End Skis", "n": 26, "cost": 733062.13, "rev": 589325.37, "mnt": 106415.77, "net": -250152.57, "neg": 80.8}, {"loc": "Downtown SLC", "asset": "Store Remodel", "n": 35, "cost": 967226.09, "rev": 987515.76, "mnt": 121534.1, "net": -101244.39, "neg": 60.0}, {"loc": "Park City", "asset": "E-Bikes", "n": 37, "cost": 1016637.01, "rev": 920029.88, "mnt": 119581.53, "net": -216188.65, "neg": 73.0}, {"loc": "Park City", "asset": "Guided Tour Vans", "n": 36, "cost": 1057836.16, "rev": 1030723.09, "mnt": 124690.52, "net": -151803.6, "neg": 66.7}, {"loc": "Park City", "asset": "High-End Skis", "n": 34, "cost": 895550.81, "rev": 1669748.27, "mnt": 111825.11, "net": 662372.37, "neg": 0.0}, {"loc": "Park City", "asset": "Store Remodel", "n": 31, "cost": 890663.41, "rev": 774937.91, "mnt": 123003.69, "net": -238729.18, "neg": 83.9}, {"loc": "Sandy", "asset": "E-Bikes", "n": 33, "cost": 944356.32, "rev": 863729.78, "mnt": 123864.21, "net": -204490.77, "neg": 66.7}, {"loc": "Sandy", "asset": "Guided Tour Vans", "n": 35, "cost": 1012248.6, "rev": 932604.77, "mnt": 131263.04, "net": -210906.87, "neg": 62.9}, {"loc": "Sandy", "asset": "High-End Skis", "n": 23, "cost": 566463.58, "rev": 622285.98, "mnt": 68207.79, "net": -12385.4, "neg": 56.5}, {"loc": "Sandy", "asset": "Store Remodel", "n": 34, "cost": 814835.75, "rev": 848714.27, "mnt": 98819.98, "net": -64941.45, "neg": 58.8}];
+const locs=[...new Set(DATA.map(r=>r.loc))],assets=[...new Set(DATA.map(r=>r.asset))];
+const $=id=>document.getElementById(id);
+locs.forEach(l=>$("loc").add(new Option(l)));assets.forEach(a=>$("asset").add(new Option(a)));
+const fm=n=>(n<0?"-":"")+"$"+Math.abs(Math.round(n)).toLocaleString();
+const roi=rs=>{const c=rs.reduce((s,r)=>s+r.cost,0);return c?rs.reduce((s,r)=>s+r.net,0)/c*100:0};
+const cls=v=>v>10?"pos":v<-10?"neg":"mid";
+const pct=v=>(v>0?"+":"")+v.toFixed(1)+"%";
+function render(){
+ const L=$("loc").value,A=$("asset").value;
+ const sel=DATA.filter(r=>(L=="All"||r.loc==L)&&(A=="All"||r.asset==A));
+ const n=sel.reduce((s,r)=>s+r.n,0),cost=sel.reduce((s,r)=>s+r.cost,0),net=sel.reduce((s,r)=>s+r.net,0);
+ const negn=sel.reduce((s,r)=>s+r.neg/100*r.n,0);
+ $("kpis").innerHTML=`<div class="kpi">Investments<b>${n}</b></div><div class="kpi">Initial cost<b>${fm(cost)}</b></div><div class="kpi">Net profit<b>${fm(net)}</b></div><div class="kpi">Weighted ROI<b>${pct(roi(sel))}</b></div><div class="kpi">Losing records<b>${n?(negn/n*100).toFixed(1):0}%</b></div>`;
+ let h="<tr><th>Asset / Location</th>"+locs.map(l=>`<th>${l}</th>`).join("")+"<th>All locations</th></tr>";
+ assets.forEach(a=>{h+=`<tr><td>${a}</td>`+locs.map(l=>{const r=DATA.find(x=>x.loc==l&&x.asset==a);const v=roi([r]);return `<td class="${cls(v)}">${pct(v)}<br><span class="note">n=${r.n}, ${r.neg}% losing</span></td>`}).join("");const v=roi(DATA.filter(x=>x.asset==a));h+=`<td class="${cls(v)}">${pct(v)}</td></tr>`});
+ h+="<tr><td>All assets</td>"+locs.map(l=>{const v=roi(DATA.filter(x=>x.loc==l));return `<td class="${cls(v)}">${pct(v)}</td>`}).join("")+`<td class="${cls(roi(DATA))}">${pct(roi(DATA))}</td></tr>`;
+ $("grid").innerHTML=h;
+ let t="<tr><th>Location / asset</th><th>Records</th><th>Initial cost</th><th>Net profit</th><th>ROI</th><th></th></tr>";
+ sel.slice().sort((a,b)=>roi([b])-roi([a])).forEach(r=>{const v=roi([r]);const w=Math.min(Math.abs(v),80)*2;t+=`<tr><td>${r.loc} / ${r.asset}</td><td>${r.n}</td><td>${fm(r.cost)}</td><td>${fm(r.net)}</td><td>${pct(v)}</td><td style="text-align:left"><span class="bar" style="width:${w}px;background:${v<0?"#c0504d":"#4f9d57"}"></span></td></tr>`});
+ $("list").innerHTML=t;
+}
+$("loc").onchange=$("asset").onchange=render;render();
+</script></body></html>
