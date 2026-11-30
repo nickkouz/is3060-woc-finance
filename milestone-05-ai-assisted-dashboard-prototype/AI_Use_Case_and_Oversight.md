@@ -18,6 +18,10 @@ Why this fits WOC: executives currently rely on spreadsheets, and the dashboard 
 | 4 | The assistant drafts a short explanation and labels any *cause* as a hypothesis. | AI |
 | 5 | A finance analyst reviews summaries before they go into board or lender material. | Human |
 
+## 2b. Test result
+
+We tested an AI assistant on five ROI questions against the 2025 data with no code allowed (details in `Prompt_Log.md`). It answered two questions correctly, ranked the best asset correctly but overstated its ROI (20 to 25% vs. 18.2%), declined to total Park City net profit instead of guessing, and miscounted Park City rows in an aside (110 vs. 138). This is the failure case below in practice.
+
 ## 3. Failure case and escalation rule
 
 **Failure case:** The assistant states a figure that is not in the data (for example, "Sandy Skis ROI is -12%" when the data says -2.2%), or states a reason for a result as if it were fact.
