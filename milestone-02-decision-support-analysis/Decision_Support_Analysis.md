@@ -76,3 +76,7 @@ Gemini (or a comparable assistant) is useful to draft hypotheses for *why* a cel
 - Re-run the numbers independently (pandas or Tableau) and confirm the tables.
 - Add one screenshot from the Tableau dashboard showing the location x asset view.
 - Replace the decision thresholds with ones WOC would accept, or keep and justify them.
+
+## 8. Process map (current state vs. future state)
+
+See `Process_Map_Current_vs_Future.png` (source: `Process_Map_Current_vs_Future.svg`). It shows how WOC makes capital decisions today (spreadsheets and intuition), four bottlenecks tied to evidence from the 2025 data, and the future-state process that fixes each one. The current-state steps are our model of the case description and should be confirmed with WOC.
