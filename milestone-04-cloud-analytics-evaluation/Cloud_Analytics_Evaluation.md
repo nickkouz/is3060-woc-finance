@@ -1,6 +1,6 @@
 # Milestone 4: Cloud Analytics Evaluation (Lab 5)
 
-**Status:** DRAFT for team review. Owner: Evan Moynihan. Reviewer: Carter Wilson.
+**Status:** Final, approved by the team on November 29, 2026. Owner: Evan Moynihan. Reviewer: Carter Wilson.
 **Question:** Which cloud platform should host WOC's executive capital-ROI dashboard, and what will it cost?
 
 ## 1. What WOC needs
