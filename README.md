@@ -38,7 +38,7 @@ Each milestone folder holds the artifact for that stage of the engagement. Every
 
 | Folder | Milestone and course lab | Artifact |
 |---|---|---|
-| `milestone-01-financial-performance-analysis/` | M1, Lab 2 (Tableau) | `Part2_WOC_Dashboard.twbx`, the Tableau dashboard "WOC Capital Investments: What Is Actually Working?" (ROI by asset type and location, initial cost vs. net profit, revenue vs. maintenance cost), and `Lab2_Tableau_Consulting_Memo.docx`, the written lab deliverables. |
+| `milestone-01-financial-performance-analysis/` | M1, Lab 2 (Tableau) | `WOC_Dashboard_Screenshot.png` (screenshot of the dashboard), `Part2_WOC_Dashboard.twbx`, the Tableau dashboard "WOC Capital Investments: What Is Actually Working?" (ROI by asset type and location, initial cost vs. net profit, revenue vs. maintenance cost), and `Lab2_Tableau_Consulting_Memo.docx`, the written lab deliverables. |
 | `milestone-02-decision-support-analysis/` | M2, Lab 6 (Gemini business analysis) | `Decision_Support_Analysis.md` (ROI by asset and location, expand/hold/fix rule, data caveats) and `Process_Map_Current_vs_Future.png` (current-state bottlenecks and the future-state process). |
 | `milestone-03-executive-dashboard-mobile-prototype/` | M3, Lab 3 (Thunkable) | `lab3-mobile-app/`: a Thunkable capital investment ROI calculator for store managers, with screenshots, a combined PDF, and a README containing the share link. |
 | `milestone-04-cloud-analytics-evaluation/` | M4, Lab 5 (Google Cloud) | `Cloud_Analytics_Evaluation.md`: comparison of hosting and analytics options for the dashboard on cost, scalability, reliability, and fit for a company of WOC's size. |
