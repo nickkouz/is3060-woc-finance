@@ -1,6 +1,6 @@
 # Milestone 2: Decision Support Analysis (Lab 6)
 
-**Status:** DRAFT for team review. Owner: Nicholas Rudy (Data Analyst). Reviewer: Nick Kouzmanoff.
+**Status:** Final, approved by the team on November 29, 2026. Owner: Nicholas Rudy (Data Analyst). Reviewer: Nick Kouzmanoff.
 **Track E question:** Where should Wasatch Outfitters Collective (WOC) put its next dollar of capital, and which existing investments are not earning their keep?
 
 ## 1. Decision to be supported

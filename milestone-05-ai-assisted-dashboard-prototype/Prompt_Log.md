@@ -1,6 +1,6 @@
 # Prompt Log: Milestone 5 AI-Assisted Dashboard Prototype
 
-**Status:** DRAFT. Each team member who uses an AI tool for WOC work should append a row.
+**Status:** Final, approved by the team on November 29, 2026. Each team member who uses an AI tool for WOC work appends a row.
 **Tool used for the entries below:** Claude (Anthropic), acting as a coding/analysis assistant on the team repo.
 
 | # | Who | Prompt (summary) | What the AI produced | Human check | Outcome |

@@ -1,6 +1,6 @@
 # Milestone 6: Implementation Roadmap
 
-**Status:** DRAFT. Owner: Nick Kouzmanoff (Project Lead). Reviewers: Carter Wilson (build), Evan Moynihan (governance).
+**Status:** Final, approved by the team on November 29, 2026. Owner: Nick Kouzmanoff (Project Lead). Reviewers: Carter Wilson (build), Evan Moynihan (governance).
 **Goal:** Replace WOC's spreadsheet-based capital tracking with an integrated Financial Information System and dashboard that shows asset ROI by location, then add AI-assisted questions on top.
 **Baseline from 2025 data:** 400 investments, $10,995,025 invested, -6.3% weighted ROI, 56.8% of investments with negative ROI.
 

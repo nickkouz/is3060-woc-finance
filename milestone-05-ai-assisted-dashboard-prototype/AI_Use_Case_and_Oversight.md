@@ -1,6 +1,6 @@
 # AI Use Case and Human Oversight (Milestone 5)
 
-**Status:** DRAFT. Owner: Carter Wilson (Solution Designer / Technology Builder). Governance review: Evan Moynihan.
+**Status:** Final, approved by the team on November 29, 2026. Owner: Carter Wilson (Solution Designer / Technology Builder). Governance review: Evan Moynihan.
 
 ## 1. Use case
 

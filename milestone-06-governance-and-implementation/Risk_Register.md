@@ -1,6 +1,6 @@
 # Milestone 6: Risk Register (Cybersecurity, Privacy, Governance)
 
-**Status:** DRAFT. Owner: Evan Moynihan (Risk and Governance Lead). Reviewer: Nick Kouzmanoff.
+**Status:** Final, approved by the team on November 29, 2026. Owner: Evan Moynihan (Risk and Governance Lead). Reviewer: Nick Kouzmanoff.
 **Scope:** Risks of replacing WOC's spreadsheet capital tracking with an integrated financial information system, a dashboard, and an AI assistant.
 **Scales:** Likelihood and Impact are rated Low / Medium / High by team judgment (not measured). Ratings should be reviewed with WOC.
 
