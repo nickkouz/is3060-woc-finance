@@ -23,7 +23,14 @@ WOC's executive team has been buying equipment, expanding rental fleets, and inv
 
 ## Dataset
 
-`woc_track_e_finance.csv`, provided with the Track E materials: 400 capital investment records across the three locations and four asset types (Store Remodel, High-End Skis, Guided Tour Vans, E-Bikes), with initial cost, year-to-date revenue, year-to-date maintenance cost, net profit, and ROI percent.
+`milestone-01-financial-performance-analysis/woc_track_e_finance.csv`, provided with the Track E materials: 400 capital investment records across the three locations and four asset types (Store Remodel, High-End Skis, Guided Tour Vans, E-Bikes), with initial cost, year-to-date revenue, year-to-date maintenance cost, net profit, and ROI percent.
+
+## Key Findings (2025 data)
+
+- WOC invested about $11.0M across 400 investments and earned a cost-weighted ROI of -6.3%; 227 of 400 investments (56.8%) lost money.
+- By asset type, High-End Skis return +18.2%, E-Bikes -1.8%, Store Remodels -15.1%, and Guided Tour Vans -20.2%.
+- Location changes the answer: High-End Skis return +74.0% in Park City but -34.1% in Downtown SLC, and E-Bikes return +36.0% in Downtown SLC but about -21% elsewhere. Guided Tour Vans lose money at all three stores.
+- Data caveat: Net_Profit does not equal revenue minus maintenance in the dataset (average gap about $27.5k per record), and the data covers one year only. See Milestone 2 for details.
 
 ## Repository Structure
 
@@ -32,10 +39,10 @@ Each milestone folder holds the artifact for that stage of the engagement. Every
 | Folder | Milestone and course lab | Artifact |
 |---|---|---|
 | `milestone-01-financial-performance-analysis/` | M1, Lab 2 (Tableau) | `Part2_WOC_Dashboard.twbx`, the Tableau dashboard "WOC Capital Investments: What Is Actually Working?" (ROI by asset type and location, initial cost vs. net profit, revenue vs. maintenance cost), and `Lab2_Tableau_Consulting_Memo.docx`, the written lab deliverables. |
-| `milestone-02-decision-support-analysis/` | M2, Lab 6 (Gemini business analysis) | `Decision_Support_Analysis.md`: evaluation of WOC's current capital planning process, its information gaps, and the recommended Financial Information System. |
+| `milestone-02-decision-support-analysis/` | M2, Lab 6 (Gemini business analysis) | `Decision_Support_Analysis.md` (ROI by asset and location, expand/hold/fix rule, data caveats) and `Process_Map_Current_vs_Future.png` (current-state bottlenecks and the future-state process). |
 | `milestone-03-executive-dashboard-mobile-prototype/` | M3, Lab 3 (Thunkable) | `lab3-mobile-app/`: a Thunkable capital investment ROI calculator for store managers, with screenshots, a combined PDF, and a README containing the share link. |
 | `milestone-04-cloud-analytics-evaluation/` | M4, Lab 5 (Google Cloud) | `Cloud_Analytics_Evaluation.md`: comparison of hosting and analytics options for the dashboard on cost, scalability, reliability, and fit for a company of WOC's size. |
-| `milestone-05-ai-assisted-dashboard-prototype/` | M5, Lab 7 (AI-assisted web page) | A working single-page prototype of one dashboard feature (asset comparison by location), the prompt log used to build it, and `AI_Use_Case_and_Oversight.md` covering failure cases and human oversight. |
+| `milestone-05-ai-assisted-dashboard-prototype/` | M5, Lab 7 (AI-assisted web page) | `index.html`, a working single-page prototype of asset comparison by location (open it in any browser); `Prompt_Log.md`, including our AI accuracy test; and `AI_Use_Case_and_Oversight.md` covering failure cases and human oversight. |
 | `milestone-06-governance-and-implementation/` | M6, Lab 11 equivalent (implementation) | `Implementation_Roadmap.md` (30-day, 60 to 90 day, and 6 to 12 month phases with owners and metrics) and `Risk_Register.md` (privacy, access, and data-quality risks with likelihood, impact, and controls). |
 
 ## How the Milestones Connect
