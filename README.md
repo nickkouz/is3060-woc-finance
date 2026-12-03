@@ -56,3 +56,5 @@ Each milestone folder holds the artifact for that stage of the engagement. Every
 ## Final Deliverable
 
 This repository plus a live executive consulting presentation of 10 to 12 slides, drawn directly from the artifacts committed here.
+
+The deck is committed here: [`final-presentation/WOC_Capital_Investment_Recommendation.pptx`](final-presentation/WOC_Capital_Investment_Recommendation.pptx), "Where should Wasatch Outfitters Collective put its next capital dollar?"
